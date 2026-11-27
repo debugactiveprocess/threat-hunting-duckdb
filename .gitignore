@@ -1,0 +1,20 @@
+# bancos e arquivos gerados pelas demos
+*.duckdb
+*.duckdb.wal
+*.wal
+saida_cloudtrail/
+achados_hec.json
+hec_recebidos.jsonl
+
+# JSON bruto do endpoint (47 MB): gere com python3 dados/gerar_dados.py
+dados/endpoint/*.json
+
+# segredos e configuração local
+.env
+.duckdbrc
+
+# sistema / editor
+__pycache__/
+.DS_Store
+Thumbs.db
+.vscode/
